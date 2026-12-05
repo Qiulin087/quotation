@@ -47,6 +47,8 @@ npm start
 
 打开 [可知星域首页](http://127.0.0.1:3300/)。选择 **使用演示数据体验**，或用知乎 App 扫码导入自己的阅读足迹。按页面提示配置模型 API，再点击封面的星球。[数据工作台](http://127.0.0.1:3300/workbench)可以管理同步、模型配置和星球库。
 
+正式星图走 agent 模块的启动方式：在 `agent/` 执行 `npm ci && npm run serve:workbench:starfield`，打开[正式星图](http://127.0.0.1:3006/)；[工作台](http://127.0.0.1:3210/)在同一服务上。几个入口的区别：3300 是 star-atlas 自带的星图首页与数据工作台，3006 是 agent 的正式星图与对话工作台，3002 是信息搜索的调试入口，3005 是采集服务的端口。
+
 ## 项目地图
 
 | 模块 | 内容 |
@@ -56,3 +58,4 @@ npm start
 | [智能体](agent/README.md) | 问答、工作台和正式星图入口 |
 | [数据采集](data-collection-service/README.md) · [信息搜索](information-search/README.md) | 本机采集、知乎搜索、API 和 MCP |
 | [设计档案](frontend-design/README.md) · [历史实现](legacy/README.md) | 早期页面、视觉稿和采集工具 |
+| [算价引擎](quotation-engine/README.md) | 零依赖纯函数算价与图结构校验引擎，输出 quote-v1 JSON |
